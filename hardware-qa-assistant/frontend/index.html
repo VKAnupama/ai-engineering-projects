@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hardware Q&A Assistant</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main class="layout">
+    <header>
+      <div>
+        <p class="eyebrow">LOCAL LINUX SYSTEM INSPECTOR</p>
+        <h1>Hardware Q&amp;A Assistant</h1>
+        <p class="sub">Ask questions about the hardware visible to this Linux system.</p>
+      </div>
+      <span class="status">● Local app</span>
+    </header>
+
+    <section class="dashboard">
+      <div class="section-heading">
+        <div><h2>System overview</h2><p>Collected directly from read-only system tools</p></div>
+        <button id="refresh" class="secondary">Refresh</button>
+      </div>
+      <div id="hardware" class="hardware-grid">
+        <article class="info-card"><span>CPU</span><strong>Loading…</strong></article>
+        <article class="info-card"><span>Memory</span><strong>Loading…</strong></article>
+        <article class="info-card"><span>Storage</span><strong>Loading…</strong></article>
+        <article class="info-card"><span>GPU</span><strong>Loading…</strong></article>
+        <article class="info-card"><span>Motherboard</span><strong>Loading…</strong></article>
+      </div>
+    </section>
+
+    <section class="chat-panel">
+      <div class="section-heading"><div><h2>Chat with your hardware</h2><p>Answers are based on collected system information.</p></div></div>
+      <div id="messages" class="messages">
+        <div class="message assistant">Hi! Ask me about your CPU, RAM, GPU, storage, or motherboard.</div>
+      </div>
+      <form id="chat-form">
+        <input id="question" autocomplete="off" placeholder="e.g. How much RAM does my system have?" required>
+        <button type="submit">Send ↗</button>
+      </form>
+      <p class="hint">The app only runs predefined, read-only inspection functions. It does not execute commands supplied by chat messages.</p>
+    </section>
+    <footer> </footer>
+  </main>
+  <script src="/static/script.js"></script>
+</body>
+</html>

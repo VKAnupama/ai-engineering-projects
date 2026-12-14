@@ -1,0 +1,30 @@
+:root { font-family: Inter, system-ui, sans-serif; color: #e8edf7; background: #0b1020; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+.layout { max-width: 1050px; margin: 0 auto; padding: 38px 22px 28px; }
+header, .section-heading { display:flex; justify-content:space-between; align-items:center; gap:18px; }
+header { margin-bottom:30px; }
+.eyebrow { color:#8ea6ff; font-size:11px; letter-spacing:2px; font-weight:700; }
+h1 { font-size:clamp(28px,5vw,42px); margin:7px 0; }
+h2 { font-size:19px; margin:0 0 5px; }
+.sub, .section-heading p, .hint, footer { color:#9ba8c0; font-size:13px; }
+.status { background:#14352f; color:#7ee0bd; padding:9px 13px; border-radius:30px; font-size:12px; white-space:nowrap; }
+.dashboard, .chat-panel { background:#121a2d; border:1px solid #25314a; border-radius:18px; padding:22px; margin-bottom:20px; }
+.section-heading { margin-bottom:17px; }
+button { border:0; border-radius:10px; background:#718cff; color:#081020; padding:12px 18px; font-weight:700; cursor:pointer; }
+button:disabled { opacity:.55; cursor:wait; }
+button.secondary { background:#25314a; color:#e8edf7; }
+.hardware-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(155px,1fr)); gap:12px; }
+.info-card { background:#0c1426; border:1px solid #25314a; border-radius:13px; padding:16px; min-height:104px; }
+.info-card span { display:block; color:#9ba8c0; font-size:12px; margin-bottom:10px; }
+.info-card strong { font-size:14px; line-height:1.45; overflow-wrap:anywhere; }
+.messages { min-height:220px; max-height:390px; overflow-y:auto; display:flex; flex-direction:column; gap:12px; padding:5px 0 18px; }
+.message { max-width:85%; padding:13px 15px; border-radius:13px; line-height:1.5; white-space:pre-wrap; }
+.assistant { background:#202c44; align-self:flex-start; }
+.user { background:#354b91; align-self:flex-end; }
+form { display:flex; gap:10px; }
+input { min-width:0; flex:1; background:#0b1427; border:1px solid #35415a; color:#fff; border-radius:11px; padding:14px; font:inherit; }
+input:focus { outline:2px solid #718cff; border-color:transparent; }
+.hint { margin-bottom:0; }
+footer { text-align:center; padding:5px 0; }
+@media(max-width:600px) { .layout{padding:24px 14px}.dashboard,.chat-panel{padding:16px}header{align-items:flex-start}.status{font-size:10px}.message{max-width:95%} }
